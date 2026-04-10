@@ -33,15 +33,15 @@
 
 ---
 
-## 🚀 My Passions
+## My Passions
 
 My passion in the tech world spans across several domains such as:
 
-*   💻 **Programming:** I love trying to make some of my ideas come to life through code.
-*   🛡️ **CyberSecurity:**  Since my 12 years old, I have been passionate about digital defense, understanding vulnerabilities, and exploring ethical hacking techniques to secure systems.
-*   ⚙️ **Reverse Engineering:** The art of deconstructing software and hardware to understand their inner workings. I really like the process of understanding everything about a system.
-*   🐧 **Linux & Open Source:** I'm a purist of open source, and i use linux for like 5 years now (I Use Arch Btw) :)
-*   📡 **Radio Communications & SDR:** This is where the digital meets the physical and this is my new hobby. I love : 
+*    **Programming:** I love trying to make some of my ideas come to life through code.
+*    **CyberSecurity:**  Since my 12 years old, I have been passionate about digital defense, understanding vulnerabilities, and exploring ethical hacking techniques to secure systems.
+*    **Reverse Engineering:** The art of deconstructing software and hardware to understand their inner workings. I really like the process of understanding everything about a system.
+*    **Linux & Open Source:** I'm a purist of open source, and i use linux for like 5 years now (I Use Arch Btw) :)
+*    **Radio Communications & SDR:** This is where the digital meets the physical and this is my new hobby. I love : 
     *   Experimenting with antennas and learning about signal propagation.
     *   The thrill of pulling data out of the air.
     *   Understanding the intricacies of various communication protocols.
@@ -49,7 +49,7 @@ My passion in the tech world spans across several domains such as:
 
 ---
 
-## 🛠️ My Tech  & Skills
+##  My Tech  & Skills
 
 Here are some of the technologies, tools, and skills I frequently use and am continuously improving:
 
