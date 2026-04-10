@@ -74,7 +74,7 @@ My project directories often reflect these interests:
 
 ---
 
-## 🌱 Currently Cultivating
+## Currently learning 
 
 *   Deepening my understanding of network protocols and advanced wireless security.
 *   Developing projects involving SDR for data reception and analysis.
